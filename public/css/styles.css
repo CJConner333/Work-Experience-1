@@ -269,11 +269,12 @@ img {
 .hero-media {
   width: 600px;
   flex-shrink: 0;
+  aspect-ratio: 4 / 3;
 }
 
 .hero-image {
   width: 100%;
-  aspect-ratio: 4 / 3;
+  height: 100%;
   object-fit: cover;
   border-radius: var(--radius);
   display: block;
@@ -824,6 +825,7 @@ img {
 
   .hero-media {
     width: 100%;
+    margin-inline: auto;
   }
 
   .playbook-grid {
@@ -842,6 +844,12 @@ img {
 
   .card-grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+
+  .playbook-grid .card-centered {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc((100% - 28px) / 2);
   }
 
   .contact-layout {
@@ -915,6 +923,11 @@ img {
 
   .playbook-grid {
     grid-template-columns: 1fr;
+  }
+
+  .playbook-grid .card-centered {
+    grid-column: auto;
+    width: 100%;
   }
 
   .card-grid {
