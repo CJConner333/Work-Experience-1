@@ -678,6 +678,22 @@ img {
   gap: clamp(32px, 5vw, 64px);
 }
 
+.honeypot {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.honeypot input {
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
 .contact-form label {
   display: block;
   font-weight: 700;
